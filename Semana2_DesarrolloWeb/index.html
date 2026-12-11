@@ -1,10 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+
+    <title>Desarrollo Web | Tecnología e Innovación</title>
 
     <style>
         * {
@@ -16,21 +17,25 @@
         body {
             font-family: Arial, sans-serif;
             background: linear-gradient(135deg, #dcefe9, #dceaf5);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            color: #58717c;
+            line-height: 1.7;
             padding: 20px;
         }
 
         .contenedor {
             background: white;
-            max-width: 750px;
+            max-width: 1000px;
             width: 100%;
-            padding: 55px 35px;
+            margin: auto;
             border-radius: 18px;
-            text-align: center;
+            overflow: hidden;
             box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        header {
+            background: #e8f5f0;
+            text-align: center;
+            padding: 45px 25px;
         }
 
         .etiqueta {
@@ -38,69 +43,324 @@
             font-size: 13px;
             letter-spacing: 3px;
             font-weight: bold;
-            margin-bottom: 25px;
+            margin-bottom: 15px;
         }
 
         h1 {
             color: #193d4b;
             font-size: 38px;
-            margin-bottom: 20px;
+            margin-bottom: 12px;
+        }
+
+        nav {
+            background: #278477;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #dcefe9;
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 35px;
+        }
+
+        section {
+            margin-bottom: 40px;
+            scroll-margin-top: 20px;
         }
 
         h2 {
-            color: #58717c;
-            font-size: 19px;
-            font-weight: normal;
-            line-height: 1.6;
-            margin-bottom: 30px;
+            color: #193d4b;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #dcefe9;
+            padding-bottom: 8px;
         }
 
         h3 {
             color: #278477;
-            font-size: 17px;
-            margin-bottom: 20px;
+            margin-bottom: 12px;
         }
 
-        .descripcion {
-            color: #71818a;
-            font-size: 14px;
-            line-height: 1.7;
+        p {
+            margin-bottom: 15px;
+        }
+
+        article {
+            background: #f4faf8;
+            padding: 22px;
+            border-radius: 12px;
+        }
+
+        .imagen {
+            width: 100%;
+            max-height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        aside {
+            background: #e8f5f0;
+            border-left: 5px solid #278477;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 35px;
+        }
+
+        .contacto a {
+            color: #278477;
+            text-decoration: none;
+        }
+
+        .contacto a:hover {
+            text-decoration: underline;
+        }
+
+        .video {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin-top: 20px;
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 12px;
         }
 
         footer {
-            margin-top: 35px;
-            color: #9aa8ad;
-            font-size: 12px;
+            background: #193d4b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <main class="contenedor">
+    <div class="contenedor">
 
-        <p class="etiqueta">TECNOLOGÍA E INNOVACIÓN</p>
+        <!-- ENCABEZADO -->
+        <header>
+            <p class="etiqueta">TECNOLOGÍA E INNOVACIÓN</p>
 
-        <h1>Desarrollo Web</h1>
+            <h1>Desarrollo Web</h1>
 
-        <h2>
-            Explorando la creación de sitios web mediante
-            herramientas y tecnologías digitales.
-        </h2>
+            <p>
+                Explorando la creación de sitios web mediante
+                herramientas y tecnologías digitales.
+            </p>
+        </header>
 
-        <h3>Desarrollado por: Lisset Ortega</h3>
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#quienes-somos">Quiénes Somos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
 
-        <p class="descripcion">
-            Este espacio representa mis primeros pasos en el
-            desarrollo de aplicaciones web, aprendiendo a
-            construir experiencias digitales desde cero.
-        </p>
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
 
+            <!-- SECCIÓN INICIO -->
+            <section id="inicio">
+                <h2>Bienvenidos a Desarrollo Web</h2>
+
+                <p>
+                    Este espacio está dedicado al aprendizaje
+                    y la exploración del desarrollo de aplicaciones
+                    web, utilizando herramientas y tecnologías
+                    que permiten crear experiencias digitales.
+                </p>
+            </section>
+
+            <!-- SECCIÓN QUIÉNES SOMOS -->
+            <section id="quienes-somos">
+                <h2>¿Quiénes Somos?</h2>
+
+                <article>
+                    <h3>Conociendo nuestro proyecto</h3>
+
+                    <p>
+                        Desarrollo Web es un proyecto académico
+                        enfocado en conocer y comprender los
+                        fundamentos de la creación de sitios web.
+                        Su propósito es explorar las herramientas
+                        y tecnologías digitales que permiten
+                        transformar ideas en espacios interactivos
+                        dentro de Internet.
+                    </p>
+
+                    <p>
+                        A través de este proyecto se busca aprender
+                        a estructurar documentos utilizando HTML5,
+                        organizar contenidos mediante etiquetas
+                        semánticas y mejorar la presentación de
+                        las páginas con estilos CSS. También se
+                        reconoce la importancia de la navegación,
+                        la accesibilidad y la organización de la
+                        información para ofrecer una experiencia
+                        clara a los usuarios.
+                    </p>
+
+                    <p>
+                        Este espacio representa un proceso de
+                        aprendizaje continuo, creatividad e
+                        innovación tecnológica, en el que cada
+                        conocimiento adquirido contribuye al
+                        desarrollo de habilidades para construir
+                        páginas web funcionales y modernas.
+                    </p>
+
+                    <img
+                        class="imagen"
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                        alt="Computadora utilizada para el desarrollo web">
+                </article>
+            </section>
+
+            <!-- SECCIÓN SERVICIOS -->
+            <section id="servicios">
+                <h2>Servicios y Áreas de Aprendizaje</h2>
+
+                <ul>
+                    <li>Creación de páginas web con HTML5.</li>
+                    <li>Diseño de sitios web con CSS.</li>
+                    <li>Organización de contenido digital.</li>
+                    <li>Desarrollo de estructuras web semánticas.</li>
+                    <li>Incorporación de imágenes, enlaces y videos.</li>
+                    <li>Exploración de herramientas de desarrollo web.</li>
+                </ul>
+            </section>
+
+            <!-- SECCIÓN CONTACTO -->
+            <section id="contacto" class="contacto">
+                <h2>Contacto</h2>
+
+                <p>
+                    Para obtener más información sobre este proyecto
+                    académico, puedes comunicarte mediante
+                    los siguientes medios de contacto:
+                </p>
+
+                <p>
+                    <strong>Correo electrónico:</strong>
+                    <a href="mailto:lilicalderon280@gmail.com">
+                        lilicalderon280@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Teléfono:</strong>
+                    <a href="tel:0980228089">
+                        0980228089
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Dirección:</strong>
+                    Quevedo - Los Ríos - Ecuador.
+                </p>
+
+                <p>
+                    <strong>Redes sociales:</strong>
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank">Facebook</a> |
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank">Instagram</a> |
+
+                    <a href="https://www.youtube.com/"
+                       target="_blank">YouTube</a>
+                </p>
+            </section>
+
+            <!-- SECCIÓN VIDEO -->
+            <section id="video">
+                <h2>Aprendiendo Desarrollo Web</h2>
+
+                <p>
+                    Video relacionado con los fundamentos
+                    de HTML y la creación de páginas web.
+                </p>
+
+                <div class="video">
+                    <iframe
+                        src="https://www.youtube.com/embed/UB1O30fR-EE"
+                        title="Introducción al desarrollo web"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <!-- INFORMACIÓN COMPLEMENTARIA -->
+            <aside>
+                <h3>Información Complementaria</h3>
+
+                <p>
+                    El desarrollo web es un campo en constante
+                    evolución. Aprender HTML, CSS y otras
+                    tecnologías permite adquirir conocimientos
+                    fundamentales para la creación de soluciones
+                    digitales.
+                </p>
+
+                <p>
+                    <strong>Dato importante:</strong>
+                    HTML5 permite organizar el contenido de una
+                    página mediante elementos semánticos que
+                    facilitan su comprensión y accesibilidad.
+                </p>
+            </aside>
+
+        </main>
+
+        <!-- PIE DE PÁGINA -->
         <footer>
-            Semana 2 | Desarrollo de Aplicaciones Web
+            <p>Desarrollado por: Lisset Ortega</p>
+            <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+            <p>Proyecto Integrador U1 | Año 2026</p>
         </footer>
 
-    </main>
+    </div>
 
 </body>
 </html>
